@@ -1,0 +1,30 @@
+# Binário gerado pelo makefile
+chip8
+
+# Artefatos de compilação
+*.o
+*.a
+*.so
+*.d
+*.out
+*.exe
+
+# Cache de ferramentas / LSP
+.cache/
+.ccls-cache/
+compile_commands.json
+
+# Debug / profiling
+*.dSYM/
+core
+vgcore.*
+callgrind.out.*
+perf.data*
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
