@@ -1,5 +1,9 @@
 # CHIP-8 Emulator
 
+[![CI](https://github.com/guilo23/chip-8/actions/workflows/ci.yml/badge.svg)](https://github.com/guilo23/chip-8/actions/workflows/ci.yml)
+
+![Pong rodando no emulador](docs/pong.gif)
+
 Um emulador de CHIP-8 escrito em C17 com SDL2 — vídeo, áudio e teclado.
 Implementa o conjunto completo de instruções originais do CHIP-8 (`0x0` a `0xF`),
 incluindo timers de delay/som a 60 Hz e beep por onda quadrada gerada em tempo real.
@@ -103,10 +107,16 @@ Esses valores ficam em `set_config_from_args()` em `chip8.c`.
 ```
 chip8.c       # emulador completo (SDL, CPU, display, áudio, input)
 makefile      # alvos: all, run
-rom/          # ROMs de teste e jogos de domínio público
+rom/          # ROMs de teste e jogos
 ```
+
+## Limitações
+
+- Não há testes automáticos de instruções. A conferência é feita com as ROMs de
+  teste, como `rom/test_opcode.ch8`. O CI só garante que o projeto compila.
+- As extensões SUPER-CHIP e XO-CHIP não são suportadas.
 
 ## Licença
 
-As ROMs em `rom/` pertencem aos seus respectivos autores e estão incluídas
-apenas para testes.
+O código está sob a licença [MIT](LICENSE). As ROMs em `rom/` pertencem aos
+seus respectivos autores e estão incluídas apenas para testes.
